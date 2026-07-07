@@ -1,0 +1,25 @@
+.float-bounce {
+  animation: floatBounce 3s ease-in-out infinite;
+}
+
+.float-bounce-delay {
+  animation: floatBounce 3s ease-in-out infinite;
+  animation-delay: 0.8s;
+}
+.medula {
+  font-family: 'Medula One', cursive;
+}
+
+@keyframes floatBounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
