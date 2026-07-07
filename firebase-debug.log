@@ -1,0 +1,37 @@
+[debug] [2026-07-07T04:17:33.672Z] ----------------------------------------------------------------------
+[debug] [2026-07-07T04:17:33.687Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-07-07T04:17:33.687Z] CLI Version:   15.22.4
+[debug] [2026-07-07T04:17:33.688Z] Platform:      win32
+[debug] [2026-07-07T04:17:33.688Z] Node Version:  v20.19.0
+[debug] [2026-07-07T04:17:33.688Z] Detected Agent: unknown
+[debug] [2026-07-07T04:17:33.688Z] Time:          Mon Jul 06 2026 23:17:33 GMT-0500 (hora estándar de Colombia)
+[debug] [2026-07-07T04:17:33.689Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-07T04:17:33.692Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\Proyectos\la-santa-club
+
+[debug] [2026-07-07T04:17:36.901Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-07-07T04:17:36.902Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] No default project found. Continuing without a project in non interactive mode.
+[info] 
+=== Hosting Setup
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 

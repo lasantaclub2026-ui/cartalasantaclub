@@ -555,6 +555,13 @@ export class App implements AfterViewInit {
       precio: '$45.000',
     },
     {
+      nombre: 'COFFE SIN',
+      categoria: 'Shots',
+      imagen: 'assets/shot8.png',
+      subcategoria: 'LICOR CAFE, MIXER MARGARITA Y LIMÓN',
+      precio: '$10.000',
+    },
+    {
       nombre: 'GREEN SIN',
       categoria: 'Shots',
       imagen: 'assets/shot1.png',
