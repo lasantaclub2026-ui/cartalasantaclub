@@ -660,7 +660,7 @@ export class App implements AfterViewInit {
       precio: '$10.000',
     },
     {
-      nombre: 'COCA-COLA',
+      nombre: 'COCA-COLA', 
       categoria: 'Otros',
       imagen: 'assets/cocacola.png',
       subcategoria: 'BEBIDA SIN LICOR',
